@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#131209">
+    <meta
+      name="description"
+      content="A searchable overview of the programming solutions in this repository."
+    >
+    <title>Practice dashboard</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./solutions.js" defer></script>
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Main navigation">
+        <a class="brand" href="#overview" aria-label="Practice dashboard home">
+          <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+          <span>Practice log</span>
+        </a>
+
+        <p class="nav-label">Workspace</p>
+        <nav class="primary-nav">
+          <a class="nav-link is-active" href="#overview" aria-current="page">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>
+            <span>Overview</span>
+          </a>
+          <a class="nav-link" href="#library">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4.5h11.5A2.5 2.5 0 0 1 19 7v12.5H7.5A2.5 2.5 0 0 1 5 17V4.5Z"/><path d="M5 17a2.5 2.5 0 0 1 2.5-2.5H19M9 8h6M9 11h6"/></svg>
+            <span>Solution library</span>
+          </a>
+          <a class="nav-link" href="#collections">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5h6l2 2h8v11H4v-13Z"/><path d="M4 9.5h16"/></svg>
+            <span>Collections</span>
+          </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+          <p class="nav-label">Profiles</p>
+          <a
+            class="profile-link"
+            href="https://codeforces.com/profile/AbubakrJ"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Codeforces
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5h5v5M19 5l-8 8"/><path d="M18 13v5a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>
+          </a>
+          <a
+            class="profile-link"
+            href="https://leetcode.com/u/abubAkrJuraev2004/"
+            target="_blank"
+            rel="noreferrer"
+          >
+            LeetCode
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5h5v5M19 5l-8 8"/><path d="M18 13v5a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>
+          </a>
+        </div>
+      </aside>
+
+      <main id="main-content" class="main-content">
+        <header class="topbar">
+          <p class="eyebrow">PERSONAL WORKSPACE</p>
+          <time id="today" class="today-label"></time>
+        </header>
+
+        <section id="overview" class="intro-section" aria-labelledby="page-title">
+          <div class="intro-copy">
+            <p class="eyebrow">YOUR PRACTICE, IN FOCUS</p>
+            <h1 id="page-title">A clearer view of your practice</h1>
+            <p class="intro-description">
+              Explore the solutions in this repository, all in one place.
+            </p>
+          </div>
+          <a class="button button-primary" href="#library">
+            Browse solutions
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </section>
+
+        <section class="stats-grid" aria-label="Repository summary">
+          <article class="stat-card stat-card-featured">
+            <div class="stat-card-top">
+              <span class="stat-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M5 19.5h14M7.5 16V10m4.5 6V5m4.5 11v-8"/></svg>
+              </span>
+              <span class="stat-note">Across this repository</span>
+            </div>
+            <p id="stat-total" class="stat-value">—</p>
+            <h2>Solution files</h2>
+            <p class="stat-description">A growing record of problems explored.</p>
+          </article>
+
+          <article class="stat-card">
+            <div class="stat-card-top">
+              <span class="stat-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="m8 8-4 4 4 4m8-8 4 4-4 4m-2-10-4 12"/></svg>
+              </span>
+              <span class="stat-note">Practice collection</span>
+            </div>
+            <p id="stat-competitive" class="stat-value">—</p>
+            <h2>Competitive programming</h2>
+            <p class="stat-description">Solutions organized in the practice archive.</p>
+          </article>
+
+          <article class="stat-card">
+            <div class="stat-card-top">
+              <span class="stat-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M8 5.5 4.5 12 8 18.5m8-13 3.5 6.5-3.5 6.5M14 4l-4 16"/></svg>
+              </span>
+              <span class="stat-note">Interview practice</span>
+            </div>
+            <p id="stat-leetcode" class="stat-value">—</p>
+            <h2>LeetCode</h2>
+            <p class="stat-description">Problems filed by difficulty.</p>
+          </article>
+
+          <article class="stat-card">
+            <div class="stat-card-top">
+              <span class="stat-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>
+              </span>
+              <span class="stat-note">Ways to practice</span>
+            </div>
+            <p id="stat-collections" class="stat-value">—</p>
+            <h2>Collections</h2>
+            <p class="stat-description">Separate spaces for different goals.</p>
+          </article>
+        </section>
+
+        <div class="content-grid">
+          <section id="library" class="panel library-panel" aria-labelledby="library-title">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">YOUR ARCHIVE</p>
+                <h2 id="library-title">Solution library</h2>
+              </div>
+              <span id="result-count" class="result-count" aria-live="polite"></span>
+            </div>
+
+            <div class="library-tools">
+              <label class="search-field">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4 4"/></svg>
+                <span class="visually-hidden">Search solutions</span>
+                <input id="solution-search" type="search" placeholder="Search by problem or folder">
+                <kbd>/</kbd>
+              </label>
+              <div id="filters" class="filter-list" aria-label="Filter by collection"></div>
+            </div>
+
+            <ul id="solution-list" class="solution-list" aria-label="Solutions"></ul>
+
+            <div id="empty-state" class="empty-state" hidden>
+              <span class="empty-mark" aria-hidden="true">?</span>
+              <h3>No matching solutions</h3>
+              <p>Try another search or choose a different collection.</p>
+              <button id="reset-filters" class="button button-secondary" type="button">
+                Clear filters
+              </button>
+            </div>
+
+            <div class="pagination">
+              <p id="page-label" class="page-label"></p>
+              <div class="pagination-actions">
+                <button id="previous-page" class="button button-secondary" type="button">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6 6-6-6 6-6"/></svg>
+                  Previous
+                </button>
+                <button id="next-page" class="button button-secondary" type="button">
+                  Next
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+                </button>
+              </div>
+            </div>
+          </section>
+
+          <aside class="side-panels">
+            <section id="collections" class="panel collection-panel" aria-labelledby="collections-title">
+              <div class="panel-heading">
+                <div>
+                  <p class="eyebrow">AT A GLANCE</p>
+                  <h2 id="collections-title">Collections</h2>
+                </div>
+                <span class="panel-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M4 5.5h6l2 2h8v11H4v-13Z"/><path d="M4 9.5h16"/></svg>
+                </span>
+              </div>
+              <div id="collection-list" class="collection-list"></div>
+            </section>
+
+            <section class="note-card" aria-labelledby="note-title">
+              <span class="note-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 3.5v3m0 11v3m8.5-8.5h-3m-11 0h-3m14.01-6.01-2.12 2.12m-7.78 7.78-2.12 2.12m12.02 0-2.12-2.12m-7.78-7.78-2.12-2.12"/><circle cx="12" cy="12" r="4"/></svg>
+              </span>
+              <p class="eyebrow">A SMALL REMINDER</p>
+              <h2 id="note-title">Progress is built one problem at a time.</h2>
+              <p>Come back to a difficult idea later. A second attempt is part of the work.</p>
+            </section>
+          </aside>
+        </div>
+
+        <footer class="page-footer">
+          <span>Practice log</span>
+          <span>Built from the solutions in this repository</span>
+        </footer>
+      </main>
+    </div>
+  </body>
+</html>
