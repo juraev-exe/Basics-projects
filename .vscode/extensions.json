@@ -1,0 +1,12 @@
+{
+    "recommendations": [
+        "binaryify.one-dark-pro",
+        "pkief.material-icon-theme",
+        "usernamehw.errorlens",
+        "esbenp.prettier-vscode",
+        "eamodio.gitlens",
+        "ritwickdey.liveserver",
+        "formulahendry.code-runner",
+        "ms-vscode.cpptools"
+    ]
+}
