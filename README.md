@@ -49,8 +49,26 @@ You can find my practice and contest profiles here:
 - LeetCode: https://leetcode.com/u/abubAkrJuraev2004/
 - Codeforces: https://codeforces.com/profile/AbubakrJ
 
+## Practice dashboard
+
+The `dashboard/` folder contains a searchable overview of the C++ solutions in
+this repository. It runs without a frontend dependency or build step.
+
+Refresh its solution index after adding or removing files:
+
+```powershell
+python dashboard\build_data.py
+```
+
+To open the dashboard, start a local web server from the repository root:
+
+```powershell
+python -m http.server 8000
+```
+
+Then visit `http://localhost:8000/dashboard/`.
+
 ## Contribution guidelines
 
 - Keep each file focused on one problem and name files clearly (`problemname.cpp` or `contest_problem.cpp`).
 - Add a short comment header in each solution with: problem name/source, brief approach, and compile instructions if non-standard.
-
