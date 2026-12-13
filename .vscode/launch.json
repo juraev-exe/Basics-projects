@@ -5,7 +5,7 @@
             "name": "C++: Build & Debug Active File",
             "type": "cppdbg",
             "request": "launch",
-            "program": "${workspaceFolder}\\build\\test.exe",
+            "program": "${fileDirname}\\${fileBasenameNoExtension}.exe",
             "args": [],
             "stopAtEntry": false,
             "cwd": "${workspaceFolder}",
@@ -20,7 +20,7 @@
                     "ignoreFailures": true
                 }
             ],
-            "preLaunchTask": "C++: Build test.cpp"
+            "preLaunchTask": "C/C++: g++.exe build active file"
         }
     ]
 }
